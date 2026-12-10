@@ -24,7 +24,7 @@ My goal was not just to create a webpage, but to get familiar with how a website
 
 Add a screenshot of my website here.
 
-![Website Preview](screenshots/website.png)
+![Website Preview](images/view.png)
 
 ## What I Want to Learn Next
 
