@@ -22,7 +22,6 @@ My goal was not just to create a webpage, but to get familiar with how a website
 
 ## Project Preview
 
-Add a screenshot of my website here.
 
 ![Website Preview](images/view.png)
 
