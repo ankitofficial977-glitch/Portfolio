@@ -41,5 +41,3 @@ This project is my first step toward understanding the technology and systems th
 I am exploring, experimenting, and learning one step at a time.
 
 ---
-
-**Thanks for visiting my project!** ⭐
